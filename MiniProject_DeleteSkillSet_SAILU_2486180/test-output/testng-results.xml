@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-10T19:52:44 IST" name="Default suite" finished-at="2026-05-10T19:53:12 IST" duration-ms="28569">
+    <groups>
+    </groups>
+    <test started-at="2026-05-10T19:52:44 IST" name="Default test" finished-at="2026-05-10T19:53:12 IST" duration-ms="28569">
+      <class name="com.selenium.miniproject.DeleteSkillSet">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.selenium.miniproject.DeleteSkillSet@292b08d6]" started-at="2026-05-10T19:52:44 IST" name="setup" finished-at="2026-05-10T19:52:53 IST" duration-ms="8884" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest()[pri:1, instance:com.selenium.miniproject.DeleteSkillSet@292b08d6]" started-at="2026-05-10T19:52:53 IST" name="loginTest" finished-at="2026-05-10T19:52:55 IST" duration-ms="2210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="navigationTest()[pri:2, instance:com.selenium.miniproject.DeleteSkillSet@292b08d6]" started-at="2026-05-10T19:52:55 IST" name="navigationTest" finished-at="2026-05-10T19:52:59 IST" depends-on-methods="com.selenium.miniproject.DeleteSkillSet.loginTest" duration-ms="3889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigationTest -->
+        <test-method signature="addCategoryTest()[pri:3, instance:com.selenium.miniproject.DeleteSkillSet@292b08d6]" started-at="2026-05-10T19:52:59 IST" name="addCategoryTest" finished-at="2026-05-10T19:53:08 IST" depends-on-methods="com.selenium.miniproject.DeleteSkillSet.navigationTest" duration-ms="9325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addCategoryTest -->
+        <test-method signature="deleteCategoryTest()[pri:4, instance:com.selenium.miniproject.DeleteSkillSet@292b08d6]" started-at="2026-05-10T19:53:08 IST" name="deleteCategoryTest" finished-at="2026-05-10T19:53:09 IST" depends-on-methods="com.selenium.miniproject.DeleteSkillSet.addCategoryTest" duration-ms="524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteCategoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.selenium.miniproject.DeleteSkillSet@292b08d6]" started-at="2026-05-10T19:53:09 IST" name="tearDown" finished-at="2026-05-10T19:53:12 IST" duration-ms="3664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.miniproject.DeleteSkillSet -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

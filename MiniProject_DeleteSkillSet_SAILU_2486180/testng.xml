@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="MiniProject Suite">
+    
+    <parameter name="browser" value="chrome"/>
+    <parameter name="browser" value="firefox"/>
+    <parameter name="browser" value="edge"/>
+    
+    <test name="Login Page Test">
+        <classes>
+            <class name="com.selenium.miniproject.DeleteSkillSet"/>
+        </classes>
+    </test>
+    
+    <test name="Add Category Test">
+        <classes>
+            <class name="com.selenium.miniproject.DeleteSkillSet"/>
+        </classes>
+    </test>
+    
+    <test name="Delete Category Test">
+        <classes>
+            <class name="com.selenium.miniproject.DeleteSkillSet"/>
+        </classes>
+    </test>
+</suite>
